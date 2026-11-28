@@ -11,6 +11,7 @@ const schema = z.object({
     name: z.string().min(1, "Name is required"),
     phone: phoneSchema,
     email: z.email("Invalid email"),
+    discipline: z.string().min(1, "Primary discipline is required"),
 })
 
 type FormData = z.infer<typeof schema>
@@ -20,7 +21,7 @@ export default function ProtocolEntry() {
     const { register, handleSubmit, formState: { errors } } = useForm<FormData>({
         resolver: zodResolver(schema),
         mode: 'onSubmit',
-        defaultValues: { name: '', phone: '', email: '' }
+        defaultValues: { name: '', phone: '', email: '', discipline: '' }
     })
 
     const [submitted, setSubmitted] = useState(false)
@@ -39,17 +40,17 @@ export default function ProtocolEntry() {
             <h1 className="text-white font-bold tracking-wider text-4xl md:text-5xl mb-12">PROTOCOL ENTRY</h1>
 
             <div className="flex flex-col gap-6 max-w-2xl">
-                <p className="text-white text-lg leading-relaxed">
+                <p className="text-white leading-relaxed">
                     This isn&apos;t a sample. It&apos;s a 7-session commitment.
                 </p>
 
                 <p className="text-white/70 leading-relaxed">
-                    Protocol Entry is not the Controlled Batch 01 waitlist. It&apos;s a separate track — a short, structured protocol for those willing to train, take, and observe across 7 sessions before the full release.
+                    Protocol Entry is by request and opens in limited cohorts. It&apos;s a separate track — a short, structured protocol for those willing to train, take, and observe across 7 sessions before the full release.
                 </p>
 
                 <div className="mt-6">
                     <h2 className="text-white font-bold tracking-wider text-sm mb-4">ENTRY CONDITION</h2>
-                    <ul className="flex flex-col gap-2">
+                    <ul className="flex flex-col gap-2.5">
                         <li className="text-white/70 leading-relaxed">Use only after meaningful training sessions.</li>
                         <li className="text-white/70 leading-relaxed">Not for casual or daily use.</li>
                     </ul>
@@ -62,8 +63,11 @@ export default function ProtocolEntry() {
                         <li className="text-white/70 leading-relaxed">Take within 30 minutes post-training, as instructed.</li>
                         <li className="text-white/70 leading-relaxed">Log your response after every session — taste, immediate observation, same-day response, next-day recovery.</li>
                         <li className="text-white/70 leading-relaxed">Keep other conditions steady. No new supplements during the protocol. Keep diet consistent.</li>
-                        <li className="text-white/70 leading-relaxed mt-4">Observe. Don&apos;t assume. Response defines use.</li>
                     </ul>
+
+                    <p className="text-white leading-relaxed mt-8">
+                        Observe. Don&apos;t assume. Response defines use.
+                    </p>
                 </div>
 
                 <p className="text-white/50 text-sm tracking-wider mt-2">
@@ -100,7 +104,7 @@ export default function ProtocolEntry() {
                         <input
                             {...register("name")}
                             type="text"
-                            placeholder="John Doe"
+                            placeholder=""
                             className="mt-2 bg-transparent border border-white/40 text-white placeholder-white/40 tracking-wider text-xs md:text-sm w-full max-w-sm focus:outline-none focus:border-white px-3 py-2"
                         />
                         {errors.name && (
@@ -126,11 +130,24 @@ export default function ProtocolEntry() {
                         <input
                             {...register("email")}
                             type="email"
-                            placeholder="johndoe@email.com"
+                            placeholder="name@domain.com"
                             className="mt-2 bg-transparent border border-white/40 text-white placeholder-white/40 tracking-wider text-xs md:text-sm w-full max-w-sm focus:outline-none focus:border-white px-3 py-2"
                         />
                         {errors.email && (
                             <p className="text-red-400 text-xs mt-1 md:mt-2">{errors.email.message}</p>
+                        )}
+
+                        <label className="self-start text-white text-xs tracking-wider mt-3 md:mt-5">
+                            PRIMARY DISCIPLINE
+                        </label>
+                        <input
+                            {...register("discipline")}
+                            type="text"
+                            placeholder="Strength training"
+                            className="mt-2 bg-transparent border border-white/40 text-white placeholder-white/40 tracking-wider text-xs md:text-sm w-full max-w-sm focus:outline-none focus:border-white px-3 py-2"
+                        />
+                        {errors.discipline && (
+                            <p className="text-red-400 text-xs mt-1 md:mt-2">{errors.discipline.message}</p>
                         )}
 
                         <button
@@ -141,10 +158,6 @@ export default function ProtocolEntry() {
                         </button>
                     </form>
                 )}
-
-                <p className="text-white tracking-wider mt-6">
-                    See yourself.
-                </p>
             </div>
         </main>
     )

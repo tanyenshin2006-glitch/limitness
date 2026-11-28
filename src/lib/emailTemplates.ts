@@ -25,11 +25,11 @@ export function protocolEntryConfirmationEmail(name: string) {
                 </h2>
 
                 <p style="color:#999; font-size:14px; line-height:1.6; margin:0 0 24px;">
-                    Your application for Protocol Entry has been received, ${name}.
+                    Your application for Protocol Entry has been recorded, ${name}.
                 </p>
 
                 <p style="color:#999; font-size:14px; line-height:1.6; margin:0 0 24px;">
-                    Applications are reviewed. Not all are accepted. Selected applicants will be contacted before the protocol begins.
+                    Selected applicants will be contacted before the protocol begins.
                 </p>
 
                 <p style="color:#fff; font-size:13px; letter-spacing:0.1em; margin:0;">
