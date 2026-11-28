@@ -37,10 +37,10 @@ export default function ProtocolEntry() {
 
     return (
         <main className="min-h-screen px-6 md:px-20 pt-40 pb-20">
-            <h1 className="text-white font-bold tracking-wider text-4xl md:text-5xl mb-12">PROTOCOL ENTRY</h1>
+            <h1 className="text-white/90 font-bold tracking-wider text-4xl md:text-5xl mb-12">PROTOCOL ENTRY</h1>
 
             <div className="flex flex-col gap-6 max-w-2xl">
-                <p className="text-white leading-relaxed">
+                <p className="text-white/90 leading-relaxed">
                     This isn&apos;t a sample. It&apos;s a 7-session commitment.
                 </p>
 
@@ -49,7 +49,7 @@ export default function ProtocolEntry() {
                 </p>
 
                 <div className="mt-6">
-                    <h2 className="text-white font-bold tracking-wider text-sm mb-4">ENTRY CONDITION</h2>
+                    <h2 className="text-white/90 font-bold tracking-wider text-sm mb-4">ENTRY CONDITION</h2>
                     <ul className="flex flex-col gap-2.5">
                         <li className="text-white/70 leading-relaxed">Use only after meaningful training sessions.</li>
                         <li className="text-white/70 leading-relaxed">Not for casual or daily use.</li>
@@ -57,7 +57,7 @@ export default function ProtocolEntry() {
                 </div>
 
                 <div className="mt-4">
-                    <h2 className="text-white font-bold tracking-wider text-sm mb-4">WHAT&apos;S REQUIRED</h2>
+                    <h2 className="text-white/90 font-bold tracking-wider text-sm mb-4">WHAT&apos;S REQUIRED</h2>
                     <ul className="flex flex-col gap-3">
                         <li className="text-white/70 leading-relaxed">Train with sufficient intensity, each session.</li>
                         <li className="text-white/70 leading-relaxed">Take within 30 minutes post-training, as instructed.</li>
@@ -65,7 +65,7 @@ export default function ProtocolEntry() {
                         <li className="text-white/70 leading-relaxed">Keep other conditions steady. No new supplements during the protocol. Keep diet consistent.</li>
                     </ul>
 
-                    <p className="text-white leading-relaxed mt-8">
+                    <p className="text-white/90 leading-relaxed mt-8">
                         Observe. Don&apos;t assume. Response defines use.
                     </p>
                 </div>
@@ -98,7 +98,7 @@ export default function ProtocolEntry() {
                         className="flex flex-col mt-2"
                         noValidate
                     >
-                        <label className="self-start text-white text-xs tracking-wider mt-2">
+                        <label className="self-start text-white/90 text-xs tracking-wider mt-2">
                             NAME
                         </label>
                         <input
@@ -111,7 +111,7 @@ export default function ProtocolEntry() {
                             <p className="text-red-400 text-xs mt-1 md:mt-2">{errors.name.message}</p>
                         )}
 
-                        <label className="self-start text-white text-xs tracking-wider mt-3 md:mt-5">
+                        <label className="self-start text-white/90 text-xs tracking-wider mt-3 md:mt-5">
                             PHONE NUMBER
                         </label>
                         <input
@@ -124,7 +124,7 @@ export default function ProtocolEntry() {
                             <p className="text-red-400 text-xs mt-1 md:mt-2">{errors.phone.message}</p>
                         )}
 
-                        <label className="self-start text-white text-xs tracking-wider mt-3 md:mt-5">
+                        <label className="self-start text-white/90 text-xs tracking-wider mt-3 md:mt-5">
                             EMAIL
                         </label>
                         <input
@@ -137,7 +137,7 @@ export default function ProtocolEntry() {
                             <p className="text-red-400 text-xs mt-1 md:mt-2">{errors.email.message}</p>
                         )}
 
-                        <label className="self-start text-white text-xs tracking-wider mt-3 md:mt-5">
+                        <label className="self-start text-white/90 text-xs tracking-wider mt-3 md:mt-5">
                             PRIMARY DISCIPLINE
                         </label>
                         <input
@@ -152,7 +152,7 @@ export default function ProtocolEntry() {
 
                         <button
                             type="submit"
-                            className="font-mono mt-6 md:mt-8 self-start px-8 py-3 border border-white text-white hover:bg-white hover:text-black transition-colors duration-[600ms] tracking-wider text-xs md:text-sm cursor-pointer"
+                            className="font-mono mt-6 md:mt-8 self-start px-8 py-3 border border-white/90 text-white/90 hover:bg-white/90 hover:text-black transition-colors duration-[600ms] tracking-wider text-xs md:text-sm cursor-pointer"
                         >
                             INITIATE ENTRY
                         </button>

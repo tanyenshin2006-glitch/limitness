@@ -61,7 +61,7 @@ export default function NavigationMenu() {
                             <Link
                                 href={link.href}
                                 onClick={close}
-                                className="text-white text-4xl md:text-5xl font-bold tracking-widest hover:text-brand transition-colors duration-600"
+                                className="text-white/90 text-4xl md:text-5xl font-bold tracking-widest hover:text-brand transition-colors duration-600"
                             >
                                 {link.label}
                             </Link>
