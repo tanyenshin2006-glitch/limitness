@@ -32,7 +32,7 @@ export default function NavigationMenu() {
                 </div>
                 <button 
                     onClick={toggleMenu}
-                    className="text-white hover:text-brand cursor-pointer transition-colors duration-600"
+                    className="text-foreground-secondary hover:text-foreground cursor-pointer transition-colors duration-600"
                 >
                 {isOpen ? (
                     <Image src="limitness_icon.svg" alt="close" width={18} height={18} />
@@ -43,7 +43,7 @@ export default function NavigationMenu() {
             </nav>
 
             <div
-                className={`fixed inset-0 z-40 bg-black flex flex-col justify-center px-6 md:px-20 transition-opacity duration-500 ${
+                className={`fixed inset-0 z-40 bg-background flex flex-col justify-center px-6 md:px-20 transition-opacity duration-500 ${
                     isOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
                 }`}
             >
@@ -61,7 +61,7 @@ export default function NavigationMenu() {
                             <Link
                                 href={link.href}
                                 onClick={close}
-                                className="text-white/90 text-4xl md:text-5xl font-bold tracking-widest hover:text-brand transition-colors duration-600"
+                                className="text-foreground-secondary text-4xl md:text-5xl font-bold tracking-widest hover:text-foreground transition-colors duration-600"
                             >
                                 {link.label}
                             </Link>

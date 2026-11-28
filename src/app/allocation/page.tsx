@@ -36,15 +36,15 @@ export default function Waitlist() {
 
   return(
     <main className="min-h-screen px-6 md:px-20 pt-40 pb-20">
-        <h1 className="text-white font-bold tracking-wider text-4xl md:text-5xl mb-12">
+        <h1 className="text-foreground font-bold tracking-wider text-4xl md:text-5xl mb-12">
             ALLOCATION
         </h1>
         <div className="flex flex-col gap-6 max-w-2xl">
-          <p className="text-white/70 font-body leading-relaxed">
+          <p className="text-foreground-secondary font-body leading-relaxed">
             A structured post-training recovery formulation, released in limited batches.
           </p>
-          <p className="text-white/70 font-body leading-relaxed">
-            Currently in controlled development. <span className="text-white">Controlled Batch 01</span> allocation is reserved strictly for those who have completed the 7-session Protocol and confirmed suitability.
+          <p className="text-foreground-secondary font-body leading-relaxed">
+            Currently in controlled development. <span className="text-foreground">Controlled Batch 01</span> allocation is reserved strictly for those who have completed the 7-session Protocol and confirmed suitability.
           </p>
         </div>
 
