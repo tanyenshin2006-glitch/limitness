@@ -35,18 +35,20 @@ export default function Waitlist() {
   }
 
   return(
-    <section className="min-h-screen flex flex-col items-center justify-center px-6 md:px-20 pt-40 pb-20">
-        <p className="font-mono text-xl md:text-3xl text-white tracking-[0.2em]">
-            CONTROLLED BATCH 01
-        </p>
-        <p className="font-body mt-6 text-xs md:text-base text-white/60 tracking-[0.15em] text-center">
-          A structured muscle recovery product, released in limited batches.
-        </p>
-        <p className="font-body mt-6 text-xs md:text-base text-white/60 tracking-[0.15em] text-center">
-          The batch is currently in controlled development.
-        </p>
+    <main className="min-h-screen px-6 md:px-20 pt-40 pb-20">
+        <h1 className="text-white font-bold tracking-wider text-4xl md:text-5xl mb-12">
+            ALLOCATION
+        </h1>
+        <div className="flex flex-col gap-6 max-w-2xl">
+          <p className="text-white/70 font-body leading-relaxed">
+            A structured post-training recovery formulation, released in limited batches.
+          </p>
+          <p className="text-white/70 font-body leading-relaxed">
+            Currently in controlled development. <span className="text-white">Controlled Batch 01</span> allocation is reserved strictly for those who have completed the 7-session Protocol and confirmed suitability.
+          </p>
+        </div>
 
-        {submitted ? (
+        {/* {submitted ? (
           <div className="flex flex-col items-center gap-4 tracking-wider text-center mt-6">
             <p className="text-white text-xs md:text-sm">Received.</p>
             <p className="text-white/60 text-xs md:text-sm">
@@ -116,7 +118,7 @@ export default function Waitlist() {
                 REQUEST ACCESS
             </button>
           </form>
-        )}
-    </section>
+        )} */}
+    </main>
   )
 }

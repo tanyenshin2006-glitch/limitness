@@ -3,7 +3,7 @@ export default function What() {
         <main className="min-h-screen px-6 md:px-20 pt-40 pb-20">
             <h1 className="text-white font-bold tracking-wider text-4xl md:text-5xl mb-12">WHY</h1>
             <div className="flex flex-col gap-6 max-w-2xl">
-                <p className="text-white font-body text-lg leading-relaxed">
+                <p className="text-white font-body leading-relaxed">
                     Everyone trains for the summit. Few think about what comes after.
                 </p>
                 <p className="text-white/70 font-body leading-relaxed">
