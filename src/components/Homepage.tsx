@@ -5,15 +5,15 @@ import Link from "next/link"
 export default function Homepage() {
   return(
     <section className="min-h-screen flex flex-col items-center justify-center px-6 md:px-2">
-      <p className="font-body text-2xl md:text-3xl text-white/90 tracking-[0.2em]">
+      <p className="font-body text-2xl md:text-3xl text-foreground tracking-[0.2em]">
         Structured recovery.
       </p>
-      <p className="font-body mt-6 text-sm md:text-base text-white/60 tracking-[0.15em]">
+      <p className="font-body mt-6 text-sm md:text-base text-foreground-secondary tracking-[0.15em]">
         For after training.
       </p>
       <Link href="/protocol-entry">
         <button
-          className="font-mono mt-8 px-3 py-2 border border-white/90 text-white/90 hover:bg-white/90 hover:text-black transition-colors duration-[600ms] tracking-wider text-sm cursor-pointer"
+          className="font-mono mt-8 px-3 py-2 border border-foreground text-foreground hover:bg-foreground hover:text-black transition-colors duration-[600ms] tracking-wider text-sm cursor-pointer"
         >
           PROTOCOL ENTRY
         </button>
