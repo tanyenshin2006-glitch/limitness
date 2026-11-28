@@ -1,9 +1,9 @@
 export default function What() {
     return (
         <main className="min-h-screen px-6 md:px-20 pt-40 pb-20">
-            <h1 className="text-white font-bold tracking-wider text-4xl md:text-5xl mb-12">WHAT</h1>
+            <h1 className="text-white/90 font-bold tracking-wider text-4xl md:text-5xl mb-12">WHAT</h1>
             <div className="flex flex-col gap-6 max-w-2xl">
-                <p className="text-white font-body leading-relaxed">
+                <p className="text-white/90 font-body leading-relaxed">
                     LIMITNESS is a post-training recovery protocol.
                 </p>
                 <p className="text-white/70 font-body leading-relaxed">

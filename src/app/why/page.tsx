@@ -1,9 +1,9 @@
 export default function What() {
     return (
         <main className="min-h-screen px-6 md:px-20 pt-40 pb-20">
-            <h1 className="text-white font-bold tracking-wider text-4xl md:text-5xl mb-12">WHY</h1>
+            <h1 className="text-white/90 font-bold tracking-wider text-4xl md:text-5xl mb-12">WHY</h1>
             <div className="flex flex-col gap-6 max-w-2xl">
-                <p className="text-white font-body leading-relaxed">
+                <p className="text-white/90 font-body leading-relaxed">
                     Everyone trains for the summit. Few think about what comes after.
                 </p>
                 <p className="text-white/70 font-body leading-relaxed">
@@ -18,7 +18,7 @@ export default function What() {
                 <p className="text-white/70 font-body leading-relaxed">
                     You&apos;re not told. You see for yourself.
                 </p>
-                <p className="text-white font-body tracking-wider mt-4">
+                <p className="text-white/90 font-body tracking-wider mt-4">
                     See yourself.
                 </p>
             </div>
