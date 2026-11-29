@@ -44,7 +44,10 @@ export default function Waitlist() {
             A structured post-training recovery formulation, released in limited batches.
           </p>
           <p className="text-foreground-secondary font-body leading-relaxed">
-            Currently in controlled development. <span className="text-foreground">Controlled Batch 01</span> allocation is reserved strictly for those who have completed the 7-session Protocol and confirmed suitability.
+            <span className="text-foreground font-mono">Controlled Batch 01</span> allocation is reserved strictly for those who have completed the 7-session Protocol and confirmed suitability.
+          </p>
+          <p className="text-foreground-secondary font-body leading-relaxed">
+            Currently in controlled development. 
           </p>
         </div>
 

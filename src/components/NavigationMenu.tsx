@@ -32,7 +32,7 @@ export default function NavigationMenu() {
                 </div>
                 <button 
                     onClick={toggleMenu}
-                    className="text-foreground-secondary hover:text-foreground cursor-pointer transition-colors duration-600"
+                    className="text-foreground-secondary hover:text-foreground cursor-pointer transition-colors duration-600 active:duration-300"
                 >
                 {isOpen ? (
                     <Image src="limitness_icon.svg" alt="close" width={18} height={18} />
@@ -61,7 +61,7 @@ export default function NavigationMenu() {
                             <Link
                                 href={link.href}
                                 onClick={close}
-                                className="text-foreground-secondary text-4xl md:text-5xl font-bold tracking-widest hover:text-foreground transition-colors duration-600"
+                                className="text-foreground-secondary text-4xl md:text-5xl font-bold tracking-widest hover:text-foreground transition-colors duration-600 active:duration-300"
                             >
                                 {link.label}
                             </Link>
