@@ -152,7 +152,7 @@ export default function ProtocolEntry() {
 
                         <button
                             type="submit"
-                            className="font-mono mt-6 md:mt-8 self-start px-8 py-3 border border-foreground text-foreground hover:bg-foreground hover:text-black transition-colors duration-600 active:duration-300 active:bg-foreground active:text-black tracking-wider text-xs md:text-sm cursor-pointer"
+                            className="font-mono mt-6 md:mt-8 self-start px-8 py-3 border border-foreground text-foreground hover:bg-foreground hover:text-black transition-colors duration-600 touch-manipulation active:duration-300 active:bg-foreground active:text-black tracking-wider text-xs md:text-sm cursor-pointer"
                         >
                             INITIATE ENTRY
                         </button>

@@ -13,7 +13,7 @@ export default function Homepage() {
       </p>
       <Link href="/protocol-entry">
         <button
-          className="font-mono mt-8 px-3 py-2 border border-foreground text-foreground hover:bg-foreground hover:text-black transition-colors duration-600 active:duration-300 active:bg-foreground active:text-black tracking-wider text-sm cursor-pointer"
+          className="font-mono mt-8 px-3 py-2 border border-foreground text-foreground hover:bg-foreground hover:text-black transition-colors duration-600 active:bg-foreground active:text-black touch-manipulation  active:duration-300 tracking-wider text-sm cursor-pointer"
         >
           PROTOCOL ENTRY
         </button>

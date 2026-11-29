@@ -32,7 +32,7 @@ export default function NavigationMenu() {
                 </div>
                 <button 
                     onClick={toggleMenu}
-                    className="text-foreground-secondary hover:text-foreground cursor-pointer transition-colors duration-600 active:duration-300"
+                    className="text-foreground-secondary hover:text-foreground cursor-pointer transition-colors duration-600 active:text-foreground active:duration-0 touch-manipulation"
                 >
                 {isOpen ? (
                     <Image src="limitness_icon.svg" alt="close" width={18} height={18} />
